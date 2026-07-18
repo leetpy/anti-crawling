@@ -1,0 +1,4 @@
+interface:
+  display_name: "授权爬虫兼容性"
+  short_description: "定位授权自动化阻断，并生成客户端修复、站点放行和回归方案"
+  default_prompt: "Use $diagnose-anti-crawling to diagnose an authorized crawler or browser automation block, correlate client and site-side evidence, and produce concrete compatibility changes plus a single-variable validation plan."
